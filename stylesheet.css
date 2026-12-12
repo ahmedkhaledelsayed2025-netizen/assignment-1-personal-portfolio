@@ -1,0 +1,93 @@
+*broder-box{box-sizing; }
+*m-auto{margin: auto;}
+.m-auto{margin:auto;}
+.container{width: 90%;}
+.clear-fixed{clear: both;}
+
+#profile{background-color:white;
+.demo{background-color:white;}
+color: black;
+text-align: center;
+padding: 20px;
+border: 2px solid;
+border-radius: 20px;} 
+
+
+.demo button{background-color: black;
+    color: aliceblue;
+    border-radius: 20px;}
+    #about{
+        background-color:white;
+        margin-top: 10px;
+        border: 2px solid;
+        border-radius: 20px;
+    }
+    .aboutme{ background-color: white;
+     text-align: center;
+    padding: 20px;
+    float: left;}
+
+    .aboutme img{ width: 100px;
+          border-radius: 50% ;
+          float: left;}
+    
+    .aboutme button{background-color: black;
+        color: white;
+        border-radius: 20px;
+        padding: 0%;
+        text-align:center;
+    }
+#MySkills{
+    background-color:white;
+    padding: 20px;
+    margin-top: 10px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+
+.box{
+
+    float: left;
+    width: 200px;
+    border: solid;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px;
+    margin: 10px;}
+
+    #Experince{
+        background-color:white ;
+        border: 2PX solid;
+        border-radius: 20px;
+        margin-top: 10px;  
+        padding: 20px; ;} 
+
+
+    .myExperince{
+        background-color:white;
+    .div1{
+        background-color: white;
+        border-bottom: 2px solid;
+        padding:auto;}
+        
+        #contact{
+            background-color: aqua;
+            border: 20px solid;
+            border-radius: 20px;
+            margin-top: 10px;
+            padding: 20px;
+        }
+        .contact-me{
+            background-color: aqua;
+            border: 2px solid;
+            border-radius: 20px;
+        }
+        .conatct-me button{
+            background-color: black;
+            color: white;
+            padding: 0;
+            border-radius: 20px;
+        }
+        
+       
+        
